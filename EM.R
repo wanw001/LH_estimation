@@ -1,11 +1,9 @@
 #### EM using LH estimation method ####
 
-setwd("C:/Users/wanwank/OneDrive - University of Tasmania/PhD_Wanwan-Kurniawan/Code/Ch1/Github/LH_estimation_method")
-
 library(rstan)
 
 ### Import the length composition sample data
-Comp <- read.csv("Comp.csv")
+Comp <- read.csv("length-sample.csv")
 
 ### Format the data for rstan
 
